@@ -6,21 +6,6 @@
 
 *截图使用模拟天气数据。实际可用时段、预警和生活指数以彩云返回的结果为准。*
 
-## 用 GitHub 网页版更新
-
-已经部署的项目可以继续沿用原来的 Cloudflare 项目和城市变量。如果网站使用默认域名，`*.pages.dev` 对应 Pages，`*.workers.dev` 对应 Workers。使用自定义域名时，请在 Cloudflare 控制台查看项目类型。
-
-1. 打开 GitHub 仓库根目录，选中 Cloudflare 生产环境所连接的分支。
-2. 点击 **Add file → Upload files**，把下表中对应的文件直接拖入。保留 `_worker.js` 开头的下划线，不要连外层目录一起上传。
-3. 填写提交说明并提交。如果使用新分支，请将更改合并到生产分支。
-4. 在 Cloudflare 的 **Deployments** 中确认部署成功。若尚未开启自动部署，按现有方式重新部署。
-5. 访问首页，依次切换常用地点，再点开“实时指标”检查天气和更新时间。
-
-| 部署方式 | 需要更新的文件 |
-| --- | --- |
-| Workers，使用仓库的 Wrangler 配置 | `_worker.js` 和 `wrangler.toml`。配置中的 `name` 应与已有 Worker 名称一致 |
-| Pages 高级模式，输出目录为仓库根目录 | `_worker.js` |
-| 更新仓库介绍和截图 | 同时上传 `README.md` 和 `caiyun.jpg`，两者只用于 GitHub 展示 |
 
 ## 首次部署
 
